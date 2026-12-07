@@ -4,7 +4,7 @@ An interactive Tableau dashboard for League of Legends coaches and players prepa
 
 ISOM 675 Data Visualization: final project.
 
-- **Live dashboard (Tableau Public):** https://public.tableau.com/app/profile/grace.yang1200/viz/worlds_2026_draft_scout/Worlds2026DraftScout#1  
+- **Live dashboard (Tableau Public):** https://public.tableau.com/app/profile/grace.yang1200/viz/worlds_2026_draft_scout/Worlds2026DraftScoutFinal?publish=yes
 - **Workbook:** `tableau/league_viz.twbx` (packaged, includes the data)
 
 ## Repository contents
